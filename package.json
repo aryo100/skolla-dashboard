@@ -1,0 +1,33 @@
+{
+  "name": "skolla-internal-dashboard",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "nuxt dev --host 127.0.0.1 --port 3101",
+    "build": "nuxt build",
+    "generate": "nuxt generate",
+    "typecheck": "nuxt typecheck",
+    "test": "vitest run",
+    "preview": "nuxt preview --port 3101",
+    "postinstall": "nuxt prepare"
+  },
+  "dependencies": {
+    "@pinia/nuxt": "^0.11.3",
+    "lucide-vue-next": "^0.577.0",
+    "nuxt": "^4.4.0",
+    "pinia": "^3.0.4",
+    "vue": "^3.5.0",
+    "vue-router": "5.2.0",
+    "vuetify": "3.13.8",
+    "vuetify-nuxt-module": "1.0.0-rc.6"
+  },
+  "devDependencies": {
+    "typescript": "^5.9.0",
+    "vitest": "^4.1.0",
+    "vue-tsc": "^3.2.0"
+  },
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "packageManager": "npm@11.21.3"
+}
